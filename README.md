@@ -1,0 +1,2 @@
+# privacysafe-screenshots
+privacysafe-screenshots
